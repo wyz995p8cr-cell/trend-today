@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ترند اليوم: أخبار ومواضيع رائجة وتقنية وثقافة ومعرفة.">
+<title>ترند اليوم | أخبار ومواضيع رائجة</title>
+<style>
+:root{--red:#df2638;--ink:#171717;--muted:#69717d;--bg:#f4f5f7;--line:#e6e8ec}
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
+a{color:inherit;text-decoration:none}.top{background:#111;color:#fff;font-size:13px;padding:7px 5%;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:#fff;border-bottom:1px solid var(--line)}.head{max-width:1120px;margin:auto;padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:30px;font-weight:900}.logo span{color:var(--red)}.tag{color:var(--muted);font-size:13px}
+nav{background:#fff;border-top:1px solid var(--line)}.navin{max-width:1120px;margin:auto;padding:0 20px;display:flex;gap:8px;overflow:auto}
+nav a{white-space:nowrap;padding:12px 14px;font-size:14px;font-weight:bold}nav a:hover{color:var(--red);border-bottom:3px solid var(--red)}
+main{max-width:1120px;margin:28px auto;padding:0 20px}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:18px;margin-bottom:28px}
+.hero-main{background:linear-gradient(135deg,#181818,#555);color:#fff;border-radius:16px;padding:30px;min-height:255px;display:flex;flex-direction:column;justify-content:end}
+.kicker{color:#ffb3bb;font-size:13px;font-weight:bold}.hero h1{font-size:29px;line-height:1.5;margin:8px 0}.hero p{color:#ddd;margin:0}
+.hero-side{display:grid;gap:18px}.mini{border-radius:16px;padding:20px;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:center}.mini strong{font-size:18px}.mini small{color:var(--muted)}
+.section-head{display:flex;justify-content:space-between;align-items:center;margin:22px 0 14px}.section-head h2{font-size:22px;margin:0}.section-head h2:before{content:"";display:inline-block;width:5px;height:23px;background:var(--red);margin-left:10px;vertical-align:middle;border-radius:4px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;min-height:210px}
+.thumb{height:105px;background:linear-gradient(135deg,#eee,#d8dce3);display:flex;align-items:center;justify-content:center;font-size:34px}
+.cardbody{padding:15px}.label{font-size:12px;color:var(--red);font-weight:bold}.card h3{font-size:17px;line-height:1.5;margin:5px 0}.card p{font-size:13px;color:var(--muted);margin:0}
+.notice{background:#fff8e8;border:1px solid #f0dfb3;padding:14px 16px;border-radius:12px;color:#694f12;margin:24px 0;font-size:13px}
+.search{display:flex;gap:8px}.search input{width:210px;border:1px solid var(--line);border-radius:9px;padding:9px 12px;font:inherit}.search button{border:0;background:var(--red);color:white;padding:9px 14px;border-radius:9px;font-weight:bold;cursor:pointer}
+footer{background:#151515;color:#eee;margin-top:45px;padding:28px 20px}.foot{max-width:1120px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot p{color:#bbb;font-size:13px;max-width:540px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero h1{font-size:24px}.grid{grid-template-columns:1fr 1fr}.head{align-items:flex-start;flex-direction:column}.search input{width:100%}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.top{font-size:12px}.logo{font-size:27px}}
+</style></head>
+<body>
+<div class="top"><span>منصة ترند اليوم</span><span id="today"></span></div>
+<header><div class="head"><div><div class="logo">ترند <span>اليوم</span> 🔥</div><div class="tag">نقرأ الحدث.. ونفهم القصة</div></div>
+<div class="search"><input id="search" type="search" placeholder="ابحث في المواضيع..." aria-label="ابحث"><button onclick="searchCards()">بحث</button></div></div></header>
+<nav><div class="navin"><a href="#home">الرئيسية</a><a href="#saudi">السعودية</a><a href="#world">العالم</a><a href="#tech">التقنية</a><a href="#culture">ثقافة ومعرفة</a><a href="#faith">مقالات دينية</a></div></nav>
+<main id="home">
+<section class="hero"><div class="hero-main"><span class="kicker">أهلاً بك</span><h1>مساحتك لمتابعة المواضيع الرائجة وفهمها</h1><p>محتوى عربي مرتب في مكان واحد، مع روابط ومصادر واضحة عند نشر الأخبار.</p></div>
+<div class="hero-side"><div class="mini"><small>قسم مميز</small><strong>أخبار السعودية والعالم</strong><span>تابع المستجدات من مصادر موثوقة.</span></div><div class="mini"><small>اكتشف المزيد</small><strong>التقنية والمعرفة</strong><span>شروحات ومقالات مبسطة للجميع.</span></div></div></section>
+<div class="notice">تنبيه: هذه نسخة أولية بتصميم جاهز. البطاقات أمثلة تحريرية وليست أخباراً مباشرة. أضف مقالاتك بعد التحقق من المعلومات وذكر مصادرها، ولا تنسخ محتوى الآخرين.</div>
+<section id="saudi"><div class="section-head"><h2>السعودية</h2></div><div class="grid">
+<article class="card"><div class="thumb">🇸🇦</div><div class="cardbody"><span class="label">السعودية</span><h3>كيف تتابع الأخبار المحلية من مصادر موثوقة؟</h3><p>دليل مبسط للوصول إلى البيانات والإعلانات الرسمية.</p></div></article>
+<article class="card" id="world"><div class="thumb">🌍</div><div class="cardbody"><span class="label">العالم</span><h3>طريقة التحقق من الخبر قبل مشاركته</h3><p>قارن الخبر بأكثر من مصدر وتأكد من تاريخ النشر.</p></div></article>
+<article class="card" id="tech"><div class="thumb">📱</div><div class="cardbody"><span class="label">التقنية</span><h3>خطوات بسيطة لحماية حساباتك على الإنترنت</h3><p>استخدم كلمات مرور قوية والتحقق بخطوتين.</p></div></article>
+<article class="card" id="culture"><div class="thumb">📚</div><div class="cardbody"><span class="label">ثقافة ومعرفة</span><h3>كيف تبني عادة القراءة اليومية؟</h3><p>ابدأ بوقت قصير واختر موضوعاً يثير اهتمامك.</p></div></article>
+<article class="card" id="faith"><div class="thumb">🕌</div><div class="cardbody"><span class="label">مقالات دينية</span><h3>أهمية الرجوع إلى المصادر الشرعية الموثوقة</h3><p>تحقق من صحة النصوص وانقل الفتاوى عن أهل العلم.</p></div></article>
+<article class="card"><div class="thumb">📈</div><div class="cardbody"><span class="label">ترند</span><h3>ما الذي يجعل موضوعاً ما ينتشر؟</h3><p>تعرّف على دور التوقيت والمشاركة والاهتمام العام.</p></div></article>
+</div></section>
+</main>
+<footer><div class="foot"><div><strong>ترند اليوم 🔥</strong><p>منصة عربية مستقلة للمواضيع الرائجة والمقالات. راجع المعلومات قبل النشر، واحترم حقوق النشر والخصوصية.</p></div><div><strong>روابط</strong><p><a href="#home">الرئيسية</a> · <a href="mailto:contact@example.com">اتصل بنا (عدّل البريد قبل النشر)</a></p></div></div></footer>
+<script>
+document.getElementById('today').textContent=new Intl.DateTimeFormat('ar-SA',{dateStyle:'full'}).format(new Date());
+function searchCards(){const q=document.getElementById('search').value.trim().toLowerCase();document.querySelectorAll('.card').forEach(c=>{c.style.display=c.innerText.toLowerCase().includes(q)?'flex':'none';});}
+document.getElementById('search').addEventListener('keydown',e=>{if(e.key==='Enter')searchCards();});
+</script></body></html>
